@@ -181,3 +181,84 @@ CREATE TABLE dbo.fact_crypto_price (
     coin_id NVARCHAR(50) NOT NULL,
     price_usd FLOAT NOT NULL
 );
+```
+## Why This Schema Works
+
+This table captures the core **analytical grain** of the project:
+
+| Column | Description |
+| :--- | :--- |
+| `time_utc` | Identifies exactly when the reading was taken. |
+| `coin_id` | Identifies the specific asset. |
+| `price_usd` | Stores the numerical market value for calculations. |
+```
+```
+
+### Key Advantages
+* **Optimized for Analytics:** This schema is purpose-built for dashboarding, aggregation, trend analysis, and metric calculation.
+* **Scalability:** The structure allows for future extensions without breaking existing logic. Planned additions include:
+    * Volume & Market Cap
+    * Source Latency
+    * Load Timestamps
+    * Anomaly Indicators
+```
+```
+
+## Repository Structure
+| Dashboard | Flows | Images | Architecture | SQL | Metadata |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `real-time-market-etl.pbix` | `Flow_1.png` | `first image.png` | `architecture.jpg` | `Create_table.sql` | `LICENSE` |
+| | `Flow_2.jpg` | `Dashboard_Gif.gif` | | | `README.md` |
+```
+```
+
+## 📂 Folder Purpose
+* **`Dashboard/`**: Power BI report file (`.pbix`).
+* **`Flows/`**: Screenshots of the Power Automate ETL pipelines.
+* **`Images/`**: Presentation visuals and dashboard preview assets.
+* **`architecture/`**: End-to-end solution topology diagram.
+* **`SQL/`**: Relational table creation scripts.
+
+---
+
+## 🛠 Technology Stack
+* **CoinGecko API** — Source of live market pricing data.
+* **Power Automate** — Orchestration and ETL workflow execution.
+* **Azure Blob Storage / Data Lake Gen2** — Raw JSON landing and lifecycle management.
+* **Azure SQL Database** — Structured persistence layer.
+* **Power BI** — Analytics and dashboard visualization.
+
+---
+
+## 🚀 Engineering Value
+> This project demonstrates practical data engineering principles:
+
+1.  **Layered Storage Design**: Raw data is stored separately from curated reporting data to improve resilience.
+2.  **Workflow-Driven Orchestration**: Power Automate acts as a lightweight engine for ingestion and ETL.
+3.  **Structured Persistence**: A clean SQL interface for BI tooling and downstream reporting.
+4.  **Reporting-Ready Delivery**: A polished dashboard that transforms raw data into business insights.
+
+---
+
+## 🔮 Future Enhancements
+- [ ] **Parameterization**: Support a larger, dynamic asset universe.
+- [ ] **Resilience**: Add error handling and retry logic in automated flows.
+- [ ] **Validation**: Introduce schema validation for API payloads.
+- [ ] **Data Modeling**: Create a Silver/Gold semantic model on top of the SQL layer.
+- [ ] **Alerting**: Introduce notifications for extreme price movements.
+
+---
+
+## 📖 Usage Notes
+1.  **Review the Architecture**: Start with the diagram to understand the solution topology.
+2.  **Inspect the Flows**: Follow the ingestion logic via the Power Automate screenshots.
+3.  **Setup SQL**: Run the script in `SQL/` to understand the target schema.
+4.  **Visualize**: Load the `.pbix` file in Power BI Desktop to review the reporting layer.
+
+---
+
+## 👨‍💻 Author
+**Kartik Bhatia**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kartik-bhatia-a82718b7)
+
+**Summary**: *Real-Time Market ETL* is a portfolio-ready cloud analytics solution demonstrating a complete pipeline from Source API to BI Reporting using the Microsoft Data Stack.
