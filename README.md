@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img src="Images/first%20image.png" alt="Real Time Market ETL Overview" width="900">
+  <img src="Images/first%20image.png" alt="Real Time Market ETL Overview" width="500">
 </p>
 
 ## Overview
@@ -62,7 +62,7 @@ The project emphasizes the following engineering concepts:
 ## Architecture Diagram
 
 <p align="center">
-  <img src="architecture/architecture.jpg" alt="Architecture Diagram" width="950">
+  <img src="architecture/architecture.jpg" alt="Architecture Diagram" width="600">
 </p>
 
 The architecture diagram shows a well-segmented **three-zone pipeline design**.
@@ -89,7 +89,7 @@ The final layer is the **Power BI dashboard**, which consumes structured SQL dat
 ## Ingestion Flow
 
 <p align="center">
-  <img src="Flows/Flow_1.png" alt="Power Automate Flow 1" width="320">
+  <img src="Flows/Flow_1.png" alt="Power Automate Flow 1" width="200">
 </p>
 
 This screenshot captures the **ingestion orchestration flow**.
@@ -111,7 +111,7 @@ This design demonstrates a professional ingestion pattern in which every API cal
 ## ETL Processing Flow
 
 <p align="center">
-  <img src="Flows/Flow_2.jpg" alt="Power Automate Flow 2" width="420">
+  <img src="Flows/Flow_2.jpg" alt="Power Automate Flow 2" width="300">
 </p>
 
 This screenshot shows the **downstream ETL workflow** that operationalizes the transformation and loading logic.
@@ -212,7 +212,7 @@ This table captures the core **analytical grain** of the project:
 ```
 ```
 
-## 📂 Folder Purpose
+##  Folder Purpose
 * **`Dashboard/`**: Power BI report file (`.pbix`).
 * **`Flows/`**: Screenshots of the Power Automate ETL pipelines.
 * **`Images/`**: Presentation visuals and dashboard preview assets.
@@ -230,8 +230,8 @@ This table captures the core **analytical grain** of the project:
 
 ---
 
-## 🚀 Engineering Value
-> This project demonstrates practical data engineering principles:
+##  Engineering Value
+ **This project demonstrates practical data engineering principles:**
 
 1.  **Layered Storage Design**: Raw data is stored separately from curated reporting data to improve resilience.
 2.  **Workflow-Driven Orchestration**: Power Automate acts as a lightweight engine for ingestion and ETL.
@@ -240,7 +240,7 @@ This table captures the core **analytical grain** of the project:
 
 ---
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 - [ ] **Parameterization**: Support a larger, dynamic asset universe.
 - [ ] **Resilience**: Add error handling and retry logic in automated flows.
 - [ ] **Validation**: Introduce schema validation for API payloads.
@@ -249,7 +249,7 @@ This table captures the core **analytical grain** of the project:
 
 ---
 
-## 📖 Usage Notes
+## Usage Notes
 1.  **Review the Architecture**: Start with the diagram to understand the solution topology.
 2.  **Inspect the Flows**: Follow the ingestion logic via the Power Automate screenshots.
 3.  **Setup SQL**: Run the script in `SQL/` to understand the target schema.
@@ -257,7 +257,7 @@ This table captures the core **analytical grain** of the project:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 **Kartik Bhatia**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kartik-bhatia-a82718b7)
 
